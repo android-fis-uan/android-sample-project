@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "co.edu.uan.android.uancasts"
-    compileSdk = 38
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "co.edu.uan.android.uancasts"
