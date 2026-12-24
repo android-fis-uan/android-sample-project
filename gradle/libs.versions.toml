@@ -23,7 +23,7 @@ mockwebserver = "5.5.1"
 kotlinxCoroutinesTest = "1.11.0"
 androidxHiltNavigationCompose = "1.4.0"
 hilt = "2.61"
-ksp = "2.3.14"
+ksp = "2.3.16"
 
 [libraries]
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
